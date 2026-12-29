@@ -1,0 +1,5 @@
+<RCC>
+ <qresource prefix="/">
+  <file alias="style/theme.qss">../src/style/theme.qss</file>
+ </qresource>
+</RCC>

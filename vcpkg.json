@@ -1,0 +1,12 @@
+{
+  "name": "pcbvisioncnc",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "qtbase",
+    "qtserialport",
+    {
+      "name": "opencv4",
+      "features": ["contrib"]
+    }
+  ]
+}
